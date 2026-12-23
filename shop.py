@@ -57,13 +57,13 @@ def revenue(product_name, qty):
 
 
 # Take order input
-item_name = input("Item Name: ")
+item_name = input("Item Name: ").strip().lower().replace(" ", "_")
 quantity = int(input("Enter Quantity: "))
 
 # Order summary
 if item_name in item_list:
     print(
-        f"\n{'=' * 32}\n\tYour Order \n{'=' * 32} \nItem: {item_name.title()} \nQuantity: "
+        f"\n{'=' * 32}\n\tYour Order \n{'=' * 32} \nItem: {item_name.title().replace('_', ' ')} \nQuantity: "
         f"{quantity} \n\n{'-' * 30}\nTotal Amount: KES {revenue(item_name, quantity):,.2f}"
     )
 else:

@@ -25,10 +25,10 @@ It turns the first lessons into working code. Each task comes from everyday Keny
 
 ## Getting started
 
-You need Python 3.13 or later, but, atleast Python 3.8 works fine. No extra libraries are required.
+You need Python 3.13 or later, but, Python 3.8 works fine. No extra libraries are required.
 
 ```bash
-git clone https://github.com/your-username/python-basics-assignment.git
+git https://github.com/MakoriNyachaki/beginner-python-for-data-science.git
 cd python-basics-assignment
 python shop.py
 python practice.py
@@ -65,7 +65,7 @@ Prices arrive as text, such as `"KES 150"`. I clean each one first, then convert
 | A 135-minute class | 2 hrs 15 mins |
 | `10 + 4 * 2 ** 2` and `(10 + 4) * 2 ** 2` | 26 and 56 |
 
-The last pair shows why order of operations matters. Brackets come first, then powers, then multiplication, then addition: the PEMDAS logic.
+The last pair shows why order of operations matters. Brackets come first, then powers, then multiplication, then addition; the PEMDAS logic.
 
 ![Arithmetic operators output](/images/section_b.png)
 

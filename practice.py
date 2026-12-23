@@ -58,7 +58,7 @@ print(f"Remaining After Sharing: KES {remaining_share:.0f}")
 # A hotel packs 47 chapatis in bags of 6.
 # How many full bags are there, and how many chapatis are left over?
 
-full_bags = CHAPATIS // 6  # Bags that are full when packeged with 6 chapatis each
+full_bags = CHAPATIS // 6  # Bags that are full when packaged with 6 chapatis each
 left_over_chapatis = CHAPATIS % 6  # Remaining chapatis after packaging
 print(f"\nFull Bags: {full_bags} \nLeft Overs: {left_over_chapatis}")
 
@@ -106,10 +106,9 @@ Explanation:
     PEMDAS
         1. Parenthesis - start with whatever that is in brackets
         2. Exponents - solve the exponents then
-        3. Multiplication - solve for an product then
-        4. Division - divide any value then
+        3. Multiplication/Division - solve for an product, division divide any value then. On the same level left to right
         5. Addition - add any addition operation then and finally
-        6. Subtratction - subtract any value that need the subtraction operatino
+        6. Subtraction - subtract any value that need the subtraction operation
 Python follows this sequence in the logical order in performing 
 mathematical operations explaining the difference in the results obtained
 from the calculations.
@@ -154,7 +153,7 @@ print(
 
 sentence = "python is fun and python is powerful"
 print(
-    f"\nCount Python Apperance: {sentence.count('python')}\n"
+    f"\nCount Python Appearance: {sentence.count('python')}\n"
     f"New Sentence: {sentence.replace('python', 'Python')}\n"
     f"\n\nSplit Sentence\n{sentence.split()}"
     f"\nNumber of words: {len(sentence.split())}"
