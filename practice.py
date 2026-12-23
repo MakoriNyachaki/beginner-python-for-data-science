@@ -107,8 +107,7 @@ Explanation:
         1. Parenthesis - start with whatever that is in brackets
         2. Exponents - solve the exponents then
         3. Multiplication/Division - solve for an product, division divide any value then. On the same level left to right
-        4. Addition - add any addition operation then and finally
-        5. Subtraction - subtract any value that need the subtraction operation
+        4. Addition/Subtraction - add or subtract, on the same level, left to right
 Python follows this sequence in the logical order in performing 
 mathematical operations explaining the difference in the results obtained
 from the calculations.

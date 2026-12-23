@@ -25,7 +25,7 @@ It turns the first lessons into working code. Each task comes from everyday Keny
 
 ## Getting started
 
-You need Python 3.13 or later, but, Python 3.8 works fine. No extra libraries are required.
+Python 3.8 or later works fine. No extra libraries are required.
 
 ```bash
 git clone https://github.com/MakoriNyachaki/beginner-python-for-data-science.git
