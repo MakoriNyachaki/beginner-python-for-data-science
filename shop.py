@@ -21,8 +21,10 @@ print(
 )
 
 # Taking Input from the customer
-customer_name = input("What is name? ")
+customer_name = input("What is your name? ")
 print(f"Welcome {customer_name.title()}!")
+
+item_list = {"sukuma", "spring_onions", "red_onions", "garlic", "pepper"}
 
 
 # revenue function
@@ -33,22 +35,25 @@ def revenue(product_name, qty):
         product_name: Name of the product being purchased
         qty: quantity of the product purchased
     Returns:
-        Total revenue
+        Total cost
     """
     if " " in product_name:
         product_name = product_name.replace(" ", "_").lower()  # replace spaces with _
 
-    if product_name.lower() == "sukuma":
-        revenue = sukuma * qty
-    elif product_name.lower() == "spring_onions":
-        revenue = spring_onions * qty
-    elif product_name.lower() == "red_onions":
-        revenue = red_onions * qty
-    elif product_name.lower() == "garlic":
-        revenue = garlic * qty
-    elif product_name.lower() == "pepper":
-        revenue = pepper * qty
-    return revenue
+    if product_name in item_list:
+        if product_name.lower() == "sukuma":
+            total_cost = sukuma * qty
+        elif product_name.lower() == "spring_onions":
+            total_cost = spring_onions * qty
+        elif product_name.lower() == "red_onions":
+            total_cost = red_onions * qty
+        elif product_name.lower() == "garlic":
+            total_cost = garlic * qty
+        elif product_name.lower() == "pepper":
+            total_cost = pepper * qty
+    else:
+        return f"{product_name} not found!"
+    return total_cost
 
 
 # Take order input
@@ -56,7 +61,10 @@ item_name = input("Item Name: ")
 quantity = int(input("Enter Quantity: "))
 
 # Order summary
-print(
-    f"\n{'=' * 32}\n\tYour Order \n{'=' * 32} \nItem: {item_name.title()} \nQuantity: "
-    f"{quantity} \n\n{'-' * 30}\nTotal Amount: KES {revenue(item_name, quantity):,.2f}"
-)
+if item_name in item_list:
+    print(
+        f"\n{'=' * 32}\n\tYour Order \n{'=' * 32} \nItem: {item_name.title()} \nQuantity: "
+        f"{quantity} \n\n{'-' * 30}\nTotal Amount: KES {revenue(item_name, quantity):,.2f}"
+    )
+else:
+    print(f"{item_name} not found!")
