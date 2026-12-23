@@ -107,8 +107,8 @@ Explanation:
         1. Parenthesis - start with whatever that is in brackets
         2. Exponents - solve the exponents then
         3. Multiplication/Division - solve for an product, division divide any value then. On the same level left to right
-        5. Addition - add any addition operation then and finally
-        6. Subtraction - subtract any value that need the subtraction operation
+        4. Addition - add any addition operation then and finally
+        5. Subtraction - subtract any value that need the subtraction operation
 Python follows this sequence in the logical order in performing 
 mathematical operations explaining the difference in the results obtained
 from the calculations.
@@ -197,7 +197,7 @@ def mpesa_transaction(message):
     Returns:
         return the summary template
     """
-    txn_msg = message.split()  # Split message to extract invidual components
+    txn_msg = message.split()  # Split message to extract individual components
     code = txn_msg[0].upper()  # extract transaction code
     sent_amount = float(txn_msg[2].replace("Ksh", "").replace(",", ""))
     recipient_name = " ".join(

@@ -28,8 +28,8 @@ It turns the first lessons into working code. Each task comes from everyday Keny
 You need Python 3.13 or later, but, Python 3.8 works fine. No extra libraries are required.
 
 ```bash
-git https://github.com/MakoriNyachaki/beginner-python-for-data-science.git
-cd python-basics-assignment
+git clone https://github.com/MakoriNyachaki/beginner-python-for-data-science.git
+cd beginner-python-for-data-science
 python shop.py
 python practice.py
 ```

@@ -30,7 +30,7 @@ item_list = {"sukuma", "spring_onions", "red_onions", "garlic", "pepper"}
 # revenue function
 def revenue(product_name, qty):
     """
-    revenure function calculates and returns the total amount used for purchase
+    revenue function calculates and returns the total amount used for purchase
     Args:
         product_name: Name of the product being purchased
         qty: quantity of the product purchased
